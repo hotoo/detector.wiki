@@ -29,6 +29,7 @@ window.external = {
 }
 ```
 
+----
 
 ```javascript
 external.max_version;   // "4.0.5.4000"
