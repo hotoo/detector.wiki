@@ -182,6 +182,12 @@ Windows Phone, IE9.
 | documentMode | 9                                                                                                     |
 | compatMode   | CSS1Compat                                                                                            |
 
+----
+
+Windows Blue, IE 11
+
+
+    Mozilla/5.0 (IE 11.0; Windows NT 6.3; Trident/7.0; .NET4.0E; .NET4.0C; rv:11.0) like Gecko
 
 ## 兼容模式
 
@@ -225,3 +231,10 @@ Windows Phone, IE9.
 * [定义文档兼容性](http://msdn.microsoft.com/zh-cn/library/cc288325(VS.85\).aspx)
 * [documentMode property](http://msdn.microsoft.com/library/cc196988.aspx)
 * [compatMode property](http://msdn.microsoft.com/library/ms533687.aspx)
+* [Internet Explorer 10 user-agent string](http://msdn.microsoft.com/en-us/library/ie/hh869301(v=vs.85\).aspx)
+* [Internet Explorer 11′s user-agent string: What does it mean?](http://www.nczonline.net/blog/2013/03/27/internet-explorer-11s-user-agent-string-what-does-it-mean/)
+* [IE11: what we know and what we can speculate](http://generatedcontent.org/post/47216611856/ie11)
+* [IE11新特性大揭秘 – IE11的现在和未来](http://www.win8mi.com/ie11.html)
+* [Internet Explorer 11 user agent makes browser look like Firefox, thumbs nose at legacy CSS hacks](http://www.engadget.com/2013/03/25/ie-11-says-it-is-like-firefox/)
+* [IE11 changes UA string but won’t ‘be’ Firefox](http://www.netmagazine.com/news/ie11-changes-ua-string-won-t-be-firefox-132651)
+* [IE11伪装成Firefox：避开旧版IE CSS](http://www.firefox.net.cn/forum/viewtopic.php?t=46911&amp;p=323263)

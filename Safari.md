@@ -59,3 +59,45 @@ iPhone 4, Safari
 | appCodeName    | Mozilla                                                                                                      |
 | product: Gecko |                                                                                                              |
 | productSub     | 20030107                                                                                                     |
+
+----
+
+小米手机：
+
+| 字段         | 值                                                                                                                                             |   |
+|--------------|------------------------------------------------------------------------------------------------------------------------------------------------|---|
+| ua           | Mozilla/5.0 (Linux; U; Android 4.0.1; zh-cn; MI-ONE Plus Build/ITL41D) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30 |   |
+| vendor       | Google Inc.                                                                                                                                    |   |
+| vendorSub    |                                                                                                                                                |   |
+| platform     | Linux armv7l                                                                                                                                   |   |
+| external     | undefined[undefined]                                                                                                                           |   |
+| appCodeName  | Mozilla                                                                                                                                        |   |
+| appName      | Netscape                                                                                                                                       |   |
+| appVersion   | 5.0 (Linux; U; Android 4.0.1; zh-cn; MI-ONE Plus Build/ITL41D) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30         |   |
+| product      | Gecko                                                                                                                                          |   |
+| productSub   | 20030107                                                                                                                                       |   |
+| screenWidth  | 480                                                                                                                                            |   |
+| screenHeight | 854                                                                                                                                            |   |
+| colorDepth   | 32                                                                                                                                             |   |
+| documentMode | undefined                                                                                                                                      |   |
+| compatMode   | CSS1Compat                                                                                                                                     |   |
+
+----
+
+| 字段         | 值                                                                                                                                                         |
+|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ua           | Mozilla/5.0 (Linux; U; Android 4.0.4; zh-CN; MI 1SC Build/IMM76D) AppleWebKit/534.31 (KHTML, like Gecko) UCBrowser/8.8.2.274 U3/0.8.0 Mobile Safari/534.31 |
+| vendor       | UCWEB                                                                                                                                                      |
+| vendorSub    |                                                                                                                                                            |
+| platform     | Linux,ARM7                                                                                                                                                 |
+| external     | undefined[undefined]                                                                                                                                       |
+| appCodeName  | Mozilla                                                                                                                                                    |
+| appName      | Netscape                                                                                                                                                   |
+| appVersion   | 5.0 (Linux; U; Android 4.0.4; zh-CN; MI 1SC Build/IMM76D) AppleWebKit/534.31 (KHTML, like Gecko) UCBrowser/8.8.2.274 U3/0.8.0 Mobile Safari/534.31 UC/     |
+| product      | Gecko                                                                                                                                                      |
+| productSub   | 20030107                                                                                                                                                   |
+| screenWidth  | 480                                                                                                                                                        |
+| screenHeight | 854                                                                                                                                                        |
+| colorDepth   | 32                                                                                                                                                         |
+| documentMode | undefined                                                                                                                                                  |
+| compatMode   | CSS1Compat                                                                                                                                                 |

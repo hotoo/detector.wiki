@@ -1,6 +1,8 @@
 欢迎关注 detector 模块。
 
-## 浏览器介绍
+[[ua/index]]
+
+## 浏览器
 
 * [[Internet Explorer]]
 * [[Chrome]]
@@ -22,17 +24,107 @@
 * [[BaiduBrowser]] - 百度浏览器
 * [[Sogou]] - 搜狗浏览器
 * [[AirView]] - 云游浏览器
-* [UC](http://www.uc.cn/)
+* [[UC]]
 * [PP 浏览器](http://e.25pp.com/)
+* [[MiuiBrowser]] - 小米浏览器
+* [海豚浏览器](http://www.dolphin.com/)
+* Android 默认浏览器 [参考](http://android.stackexchange.com/questions/4271/android-browser)
+* [[Yandex]]
+
+## 渲染引擎 (Layout Engine)
+
+* Trident
+* Webkit
+* Gecko
+* Presto
+* [[Blink]]
+
+## JavaScript 引擎
+
+* Mozilla
+    * SpiderMonkey - Netscape Navigator
+    * Rhino
+    * TraceMonkey - Mozilla Firefox 3.5~3.6
+    * JaegerMonkey - Mozilla Firefox 4.0+
+    * IonMonkey - Mozilla Firefox 18+
+    * [Servo](https://github.com/mozilla/servo)
+* Apple
+    * Nitro - Apple Safari 4
+    * JavaScriptCore
+* Google
+    * [V8](https://github.com/v8/v8) - Google Chrome
+* Microsoft
+    * Chakra - Internet Explorer 9~10
+* Opera
+    * Linear A，用于Opera 4.0～6.1版本。
+    * Linear B，用于Opera 7.0～9.2版本。
+    * Futhark，用于Opera 9.5～10.2版本。
+    * Carakan，由Opera软件公司编写，自Opera10.50版本开始使用。
+
+### See Also
+
+* [JavaScript Engine](http://en.wikipedia.org/wiki/JavaScript_engine)
 
 ## 操作系统
 
 * [[Windows]]
+* Mac OS X
+* Linux
+* [[Android]]
+* iOS
+* [YunOS](http://yunos.com/)
+* [YlmfOS](http://www.ylmf.com/)
+
+## 硬件设备
+
+* Microsoft Windows PC
+* Microsoft Windows Phone
+* Apple Macintosh PC
+* Apple iPhone
+* Apple iPad
+* Apple iPod
+* Google Nexus
+    * HTC Nexus One
+    * SAMSUNG Nexus S
+    * SAMSUNG Galaxy Nexus
+    * LG Nexus 4
+    * Google Nexus 7
+    * SAMSUNG Galaxy Nexus
+    * SAMSUNG Galaxy S4
+* Nokia - 诺基亚
+* Mototola - 摩托罗拉
+* Blackberry - 黑莓
+* [[Aliyun]] - 阿里云
+
+## Joke
+
+```
+Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like Gecko) Chrome/26.0.1410.43 Safari/537.31
+```
+
+Chrome 说自己是 Safari，Safari 说自己是 KHTML， KHTML 说自己长得像 Gecko，
+然后大家都说自己是 Mozilla 的 Firefox。
+
+不止是 Chrome，IE 也是：
+
+```
+Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.1; Trident/6.0)
+```
+
+IE 说其实我可以是 Mozilla Firefox。
+
+* [History of the user-agent string](http://www.nczonline.net/blog/2010/01/12/history-of-the-user-agent-string/)
+* [History of the browser user-agent string](http://webaim.org/blog/user-agent-string-history/)
+* [UserAgent的历史变迁](http://article.yeeyan.org/view/heart5/19211)
+
 
 ## 延伸阅读
 
-* [user-agent-string.info](http://user-agent-string.info/)
 * [UserAgent String](http://www.useragentstring.com/)
+* [user-agent-string.info](http://user-agent-string.info/)
+* [user-agent.org](http://www.user-agents.org/)
+* [Understanding user-agent strings](http://msdn.microsoft.com/en-us/library/ms537503(v=vs.85\).aspx)
+* [What's My User Agent](http://whatsmyuseragent.com/)
 * [Detector](http://hotoo.me/tmp/detector.html)
 
 ----
@@ -49,3 +141,5 @@
 
 * [中国互联网流量大盘 - CNZZ](http://data.cnzz.com/)
 * [百度统计流量研究院](http://tongji.baidu.com/data/)
+
+[[misc]]
