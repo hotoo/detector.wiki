@@ -1,1 +1,1 @@
-欢迎关注 detector 模块。详情请点击这里：[Index](wiki/index.md)
+欢迎关注 detector 模块。详情请点击这里：[Wiki](http://aralejs.org/detector/wiki/index)
