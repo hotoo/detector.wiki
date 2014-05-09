@@ -1,0 +1,1 @@
+[aralejs.org/detector](http://aralejs.org/detector/)
