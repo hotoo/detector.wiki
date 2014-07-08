@@ -12,3 +12,8 @@
 * [Unknown User Agent fragments](https://www.whatismybrowser.com/developers/unknown-user-agent-fragments)
 * [What is the standard format for a browser's User-Agent string?](http://stackoverflow.com/questions/2601372/what-is-the-standard-format-for-a-browsers-user-agent-string)
 * [阿里集团的客户端UA规范 - 正式版](http://velocity.alibaba-inc.com/projects/cross-end-web/wiki/App-ua)
+
+* [WURFL, the Wireless Universal Resource FiLe](http://wurfl.sourceforge.net/) 
+  * [@sf.net](http://sourceforge.net/projects/wurfl/)
+* [scientiamobile.com](http://dbapi.scientiamobile.com/wiki/index.php/Main_Page)
+* [收集几个移动平台浏览器的User-Agent](http://luckerme.com/archives/1011.html)
