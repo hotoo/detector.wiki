@@ -1,4 +1,4 @@
-欢迎关注 detector 模块。详情请点击这里：[Wiki](http://aralejs.org/detector/wiki/index)
+> 欢迎关注 detector 模块。详情请点击这里：[Wiki](http://aralejs.org/detector/wiki/index)
 
 * IE
   * [Understanding user-agent strings](http://msdn.microsoft.com/en-us/library/ms537503(v=vs.85).aspx)
