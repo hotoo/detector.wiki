@@ -1,1 +1,1 @@
-[aralejs.org/detector](http://aralejs.org/detector/)
+[spmjs.io/docs/detector](http://spmjs.io/docs/detector/)
