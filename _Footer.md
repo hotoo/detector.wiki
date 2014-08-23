@@ -1,1 +1,1 @@
-[spmjs.io/docs/detector](http://spmjs.io/docs/detector/)
+[spmjs.io/package/detector](http://spmjs.io/package/detector/)
