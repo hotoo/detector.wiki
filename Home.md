@@ -17,3 +17,7 @@
   * [@sf.net](http://sourceforge.net/projects/wurfl/)
 * [scientiamobile.com](http://dbapi.scientiamobile.com/wiki/index.php/Main_Page)
 * [收集几个移动平台浏览器的User-Agent](http://luckerme.com/archives/1011.html)
+
+----
+
+* [App Store Distribution](https://developer.apple.com/support/appstore/)
