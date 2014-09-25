@@ -21,3 +21,4 @@
 ----
 
 * [App Store Distribution](https://developer.apple.com/support/appstore/)
+* [iOS Version Stats](http://david-smith.org/iosversionstats/)
