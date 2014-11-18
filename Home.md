@@ -22,3 +22,4 @@
 
 * [App Store Distribution](https://developer.apple.com/support/appstore/)
 * [iOS Version Stats](http://david-smith.org/iosversionstats/)
+* [tobie/ua-parser](https://github.com/tobie/ua-parser) - 汇集了众多语言的实现，并有非常丰富的规则定义。
