@@ -46,16 +46,16 @@ BlackBerry9000/5.0.0.93 Profile/MIDP-2.0 Configuration/CLDC-1.1 VendorID/179
 <table cellspacing="0" cellpadding="5" align="center">
   <thead>
     <tr>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td colspan="3" rowspan="1">Web View objects</td>
+      <th>&nbsp;</th>
+      <th>&nbsp;</th>
+      <th colspan="3" rowspan="1">Web View objects</th>
     </tr>
     <tr>
-      <td><strong>OS</strong></td>
-      <td><strong>Browser application</strong></td>
-      <td><strong>BrowserField2</strong></td>
-      <td><strong>RenderingApplication</strong></td>
-      <td><strong>QnxWebStageView</strong></td>
+      <th><strong>OS</strong></th>
+      <th><strong>Browser application</strong></th>
+      <th><strong>BrowserField2</strong></th>
+      <th><strong>RenderingApplication</strong></th>
+      <th><strong>QnxWebStageView</strong></th>
     </tr>
   </thead>
   <tbody>
