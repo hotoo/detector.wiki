@@ -43,7 +43,7 @@ BlackBerry9000/5.0.0.93 Profile/MIDP-2.0 Configuration/CLDC-1.1 VendorID/179
 
 ## BlackBerry Web 平台渲染引擎演变历程
 
-<table border="1" cellspacing="0" cellpadding="5" align="center">
+<table cellspacing="0" cellpadding="5" align="center">
   <tbody>
     <tr>
       <td>&nbsp;</td>
