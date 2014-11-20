@@ -44,7 +44,7 @@ BlackBerry9000/5.0.0.93 Profile/MIDP-2.0 Configuration/CLDC-1.1 VendorID/179
 ## BlackBerry Web 平台渲染引擎演变历程
 
 <table cellspacing="0" cellpadding="5" align="center">
-  <tbody>
+  <thead>
     <tr>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
@@ -57,6 +57,8 @@ BlackBerry9000/5.0.0.93 Profile/MIDP-2.0 Configuration/CLDC-1.1 VendorID/179
       <td><strong>RenderingApplication</strong></td>
       <td><strong>QnxWebStageView</strong></td>
     </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>Tablet OS 1.x - 2.x</td>
       <td>WebKit</td>
