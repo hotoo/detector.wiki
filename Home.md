@@ -36,6 +36,8 @@
 
 ----
 
+* [CNZZ 数据中心](http://data.cnzz.com/)
+* [百度统计 - 流量研究院](http://tongji.baidu.com/data/browser)
 * [App Store Distribution](https://developer.apple.com/support/appstore/)
 * [iOS Version Stats](http://david-smith.org/iosversionstats/)
 * [tobie/ua-parser](https://github.com/tobie/ua-parser) - 汇集了众多语言的实现，并有非常丰富的规则定义。
