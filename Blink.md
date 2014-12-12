@@ -42,12 +42,12 @@ window.chrome && "CSS" in window
 
 ```
 Google Chrome	39.0.2171.95 (正式版本) 
- 修订版本	86b48442d063e82f94969f5439badf11c9baeacc-refs/branch-heads/2171@{#461}
- 操作系统	Mac OS X 
-   Blink	537.36 (@186555)
-JavaScript	V8 3.29.88.17
-   Flash	16.0.0.235
- 用户代理	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36
+      修订版本	86b48442d063e82f94969f5439badf11c9baeacc-refs/branch-heads/2171@{#461}
+      操作系统	Mac OS X 
+        Blink	537.36 (@186555)
+   JavaScript	V8 3.29.88.17
+        Flash	16.0.0.235
+      用户代理	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36
 ```
 
 ## 参考
