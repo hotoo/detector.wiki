@@ -107,6 +107,7 @@
 * Mototola - 摩托罗拉
 * Blackberry - 黑莓
 * [阿里云设备](Aliyun.md)
+* [魅族](meizu.md)
 
 ## Joke
 
