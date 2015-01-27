@@ -7,11 +7,11 @@
 
 ## 浏览器
 
-* [Internet Explorer](internet-explorer.md)
-* [Chrome](chrome.md)
-* [Firefox](firefox.md)
+* [Internet Explorer](Internet-Explorer.md)
+* [Chrome](Chrome.md)
+* [Firefox](Firefox.md)
 * [Safari](safari.md)
-* [Opera](opera.md)
+* [Opera](Opera.md)
 * [360](360.md)
 * [世界之窗浏览器(TheWorld)](TheWorld.md)
 * [傲游浏览器(Maxthon)](Maxthon.md)
@@ -25,14 +25,19 @@
 * [猎豹浏览器](LBBrowser.md)
 * [淘宝浏览器](TaoBrowser.md)
 * [百度浏览器](BaiduBrowser.md)
-* [[Sogou]] - 搜狗浏览器
-* [[AirView]] - 云游浏览器
-* [[UC]]
+* [搜狗浏览器](Sogou.md)
+* [云游浏览器](AirView)
+* [UC](UC.md)
 * [PP 浏览器](http://e.25pp.com/)
-* [[MiuiBrowser]] - 小米浏览器
-* [海豚浏览器](http://www.dolphin.com/)
+* [小米浏览器](MiuiBrowser.md)
+* [海豚浏览器](dolphin.md)
 * Android 默认浏览器 [参考](http://android.stackexchange.com/questions/4271/android-browser)
-* [[Yandex]]
+* [Yandex](Yandex.md)
+* [WebView](webview.md)
+* [eZ browser](ezbrowser.md)
+* [Polaris](polaris.md)
+* [华为天天浏览器](http://browser.vmall.com/)
+* [千寻浏览器](http://www.qxllq.com/) - 百度推出，基于 Trident 内核。屎一样的 UA
 
 ## 渲染引擎 (Layout Engine)
 
@@ -40,7 +45,7 @@
 * Webkit
 * Gecko
 * Presto
-* [[Blink]]
+* [Blink](Blink.md)
 
 ## JavaScript 引擎
 
@@ -70,13 +75,17 @@
 
 ## 操作系统
 
-* [[Windows]]
+* [Windows](Windows.md)
 * Mac OS X
 * Linux
-* [[Android]]
+* [Android](Android.md)
 * iOS
-* [YunOS](http://yunos.com/)
+* [阿里云OS](http://yunos.com/)
 * [YlmfOS](http://www.ylmf.com/)
+
+----
+
+* [操作系统别名](os-alias.md)
 
 ## 硬件设备
 
@@ -97,7 +106,7 @@
 * Nokia - 诺基亚
 * Mototola - 摩托罗拉
 * Blackberry - 黑莓
-* [[Aliyun]] - 阿里云
+* [阿里云设备](Aliyun.md)
 
 ## Joke
 
