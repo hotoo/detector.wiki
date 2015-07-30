@@ -13,6 +13,12 @@
 
 ## 渲染引擎 (Rendering Engine)
 
+## JavaScript 引擎
+
+* Safari: Nitro
+* Chrome: V8
+* Firefox: SipderMonkey
+* IE: Chakra
 
 ----
 
