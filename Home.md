@@ -48,6 +48,7 @@
 * [iOS Version Stats](http://david-smith.org/iosversionstats/)
 * [tobie/ua-parser](https://github.com/tobie/ua-parser) - 汇集了众多语言的实现，并有非常丰富的规则定义。
 * [浏览迷](http://liulanmi.com/)
+* [友盟指数](http://www.umindex.com/)
 
 ## Reference
 
